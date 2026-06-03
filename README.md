@@ -2,7 +2,7 @@
 
 Guidelines techniques pour les projets web — althart.
 
-Consultable en ligne : https://pstilhart.github.io/bonnes__pratiques
+Consultable en ligne : https://paulstilhart.github.io/bonnes__pratiques
 
 ## Setup GitHub Pages
 

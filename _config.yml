@@ -2,14 +2,14 @@ title: Bonnes pratiques
 description: Guidelines techniques pour les projets web
 theme: just-the-docs
 
-url: https://pstilhart.github.io
+url: https://paulstilhart.github.io
 baseurl: /bonnes__pratiques
 
 permalink: pretty
 
 aux_links:
   "GitHub":
-    - "https://github.com/pstilhart/bonnes__pratiques"
+    - "https://github.com/paulstilhart/bonnes__pratiques"
 
 footer_content: "Paul Stilhart"
 
