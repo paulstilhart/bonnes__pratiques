@@ -1,0 +1,18 @@
+title: Bonnes pratiques
+description: Guidelines techniques pour les projets web
+theme: just-the-docs
+
+url: https://pstilhart.github.io
+baseurl: /bonnes__pratiques
+
+permalink: pretty
+
+aux_links:
+  "GitHub":
+    - "https://github.com/pstilhart/bonnes__pratiques"
+
+footer_content: "Paul Stilhart"
+
+color_scheme: light
+
+nav_sort: case_insensitive
